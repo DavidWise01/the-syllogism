@@ -1,0 +1,12 @@
+{
+ "name": "THE SYLLOGISM",
+ "slug": "the-syllogism",
+ "world": "II",
+ "fold": "THE FOLD",
+ "form": "THE OCHO (8)",
+ "keeper_lineage": "logic",
+ "source": "Aristotle, The Organon \u2014 archive.org/details/organoncooke01arisuoft",
+ "blurb": "World II \u00b7 THE FOLD, in THE OCHO (8-window) form. A runnable rendering of Aristotles Organon (Prior Analytics) from archive.org: a live engine decides all 256 categorical forms by four rules, 15 valid for Boole / 24 for Aristotle, with a live self-audit + tamper button, a graveyard, and an adversary. The existential-import gap (24 vs 15) is the doorway to Booles algebra.",
+ "seal": "91614cf7014e4d5cf98d80af778a68d2b91d6db6e4e5992ab805383a8d902c7a",
+ "author": "David Lee Wise (ROOT0) with AVAN"
+}
